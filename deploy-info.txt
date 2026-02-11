@@ -1,0 +1,20 @@
+GitHub 仓库已创建成功！
+
+仓库地址: https://github.com/pyy718/shiwanwang-docs
+仓库名称: shiwanwang-docs
+
+接下来需要部署到 Vercel：
+
+方式1：手动在 Vercel 控制台导入
+1. 访问 https://vercel.com/new
+2. 选择 "Import Git Repository"
+3. 找到 pyy718/shiwanwang-docs
+4. 点击 Import
+5. 保持默认设置，点击 Deploy
+
+方式2：使用 Vercel CLI（需要您执行）
+cd "d:\ui代码页\试玩网\最新demo跟prd\docs-site"
+vercel --prod
+
+部署完成后，Vercel 会自动生成一个域名，类似：
+https://shiwanwang-docs.vercel.app
